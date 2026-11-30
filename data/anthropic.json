@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "ticker": "ANT",
   "filed": "2026-10-26",
-  "status": "Listed on Nasdaq (ANT) on 2026-11-19 at $83.00 a share (424B4, Nov 19): priced Nov 18 above the $70.00-$78.00 range and upsized to 980,000,000 Class A shares (956,351,354 new, 23,648,646 from selling stockholders; $81.34B), plus a $26.0B concurrent Class N private placement (313,253,007 shares at $83.00) with Google, NVIDIA, AMD, Broadcom, Micron, Microsoft and TSMC. 13,219,642,276 shares outstanding after the offering; 147,000,000-share underwriter option, exercise not yet disclosed",
+  "status": "Listed on Nasdaq (ANT) on 2026-11-19 at $83.00 a share (424B4, Nov 19): priced Nov 18 above the $70.00-$78.00 range and upsized to 980,000,000 Class A shares (956,351,354 new, 23,648,646 from selling stockholders), plus a $26.0B concurrent Class N private placement (313,253,007 shares at $83.00) with Google, NVIDIA, AMD, Broadcom, Micron, Microsoft and TSMC. Closed Nov 20 (8-K, filed Nov 25) with the underwriters' 147,000,000-share option exercised in full: 1,127,000,000 Class A shares sold (1,103,351,354 by the company), about $119.5B gross including the private placement; 13,366,642,276 shares outstanding after the offering per the 424B4's full-exercise figure",
   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
   "notes": "US$ millions from Anthropic's S-1 (unaudited quarters). Net loss is dominated by non-cash changes in the fair value of convertible notes, derivatives and SAFEs, which grow as the company's valuation rises. Adjusted operating income excludes stock-based compensation, non-cash charitable contributions and the $1.5B Bartz copyright settlement (Q3 2025). After the IPO, append each quarter from the 10-Q.",
   "quarters": [
@@ -360,17 +360,17 @@
     "priceLow": 70.0,
     "priceHigh": 78.0,
     "priced": 83.0,
-    "sharesOffered": 980000000,
+    "sharesOffered": 1127000000,
     "underwriterOption": 147000000,
-    "sharesOutstandingAfter": 13219642276,
+    "sharesOutstandingAfter": 13366642276,
     "privatePlacementB": 26.0,
-    "netProceedsMidB": 104.8,
+    "netProceedsMidB": 117.0,
     "expectedPricing": "2026-11-18",
     "expectedTrading": "2026-11-19",
     "listed": "2026-11-19",
     "exchange": "Nasdaq",
     "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
-    "note": "Final terms from the 424B4 prospectus (Nov 19) and pricing FWP (Nov 18): priced at $83.00 (range $70.00-$78.00) and upsized from 825,000,000 shares; the S-1MEF (Nov 18) registered 178,250,000 more shares. netProceedsMidB now holds the final estimate at the $83.00 price: about $104.8B from the IPO and private placement combined, or about $117.0B if the 147,000,000-share underwriter option is exercised in full (exercise not disclosed as of Nov 23). Price to underwriters $82.43878 a share. Settlement Nov 20.",
-    "underwriterOptionExercised": null
+    "note": "Final terms from the 424B4 prospectus (Nov 19) and pricing FWP (Nov 18): priced at $83.00 (range $70.00-$78.00) and upsized from 825,000,000 shares; the S-1MEF (Nov 18) registered 178,250,000 more shares. Closing 8-K (event Nov 19, filed Nov 25, https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm): the IPO closed Nov 20 at 1,127,000,000 Class A shares (1,103,351,354 from the company, 23,648,646 from selling stockholders), including full exercise of the underwriters' 147,000,000-share option; gross proceeds of the IPO and the concurrent private placement about $119.5B before underwriting discounts and expenses. sharesOutstandingAfter keeps the 424B4 base-case 13,219,642,276; with the option exercised in full the 424B4 gives 13,366,642,276 (7,730,103,996 Class A). netProceedsMidB keeps the 424B4 base-case estimate of about $104.8B; the 424B4 put it at about $117.0B with full exercise (the 8-K gives gross, not net). Price to underwriters $82.43878 a share. Share counts and net proceeds updated for the full option exercise: 1,127,000,000 Class A shares sold (8-K, Nov 25), 13,366,642,276 shares outstanding and about $117.0B net proceeds including the private placement (424B4 full-exercise figures).",
+    "underwriterOptionExercised": true
   }
 }

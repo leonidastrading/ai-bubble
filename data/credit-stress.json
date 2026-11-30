@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "notes": "Reported market prices of AI borrowers' credit: 5-year credit default swap (CDS) spreads in basis points and bond prices in cents on the dollar, each from a dated report. Curated weekly; CDS data itself is behind paywalls (ICE, S&P, Bloomberg).",
   "borrowers": [
     {
@@ -64,6 +64,12 @@
           "bps": 1232.6,
           "note": "Widened as much as 76.2 bps on Friday; AI Weekly summary of a Bloomberg report, provider not named. CNBC on Nov 18 put the spread 'recently between 1,100-1,200'",
           "source": "https://aiweekly.co/alerts/coreweave-five-year-cds-blows-out-to-1233bp-as-ai-credit-trade-cracks-oracle"
+        },
+        {
+          "date": "2026-11-25",
+          "bps": 1314,
+          "note": "Record of the past two sessions, '68% probability of default within five years'; Reuters (syndicated copy, dated Nov 24 US / Nov 25 Asia), provider not named. BigGo (Nov 25) attributes the same 1,314 to S&P Global Market Intelligence, up from 1,167 a month earlier. Date is the report's; session not stated",
+          "source": "https://mix929.com/2026/11/24/ai-credit-default-swap-spreads-widen/"
         }
       ],
       "bonds": [
@@ -98,6 +104,14 @@
           "date": "2026-11-12",
           "note": "Up 0.3 pt on Thursday morning after Q3 results, Bloomberg data via Stocktwits; CNBC put the same notes' yield at 15.5% on Nov 10, down from 16.7% on Nov 5. CoreWeave said it will not issue unsecured debt at current yields",
           "source": "https://finance.yahoo.com/markets/stocks/articles/coreweave-bonds-signal-cooling-investor-192736400.html"
+        },
+        {
+          "name": "Notes due October 2031",
+          "price": 74.23,
+          "yield": 17.91,
+          "date": "2026-11-25",
+          "note": "Down 1.92 cents on the day, Tradeweb via Reuters (Investing.com). June 2030 notes down 3.79 cents to a record-low 76.55. Bloomberg (via Benzinga, Nov 27) reported the largest daily rise in CoreWeave's CDS on record the same day, implying more than 70% odds of default; a $4.5B Meta-linked GPU loan was being marketed at 7%-7.5%",
+          "source": "https://www.investing.com/news/stock-market-news/coreweave-bonds-plunge-as-2031-yield-surges-to-1791-shares-drop-10-5051151"
         }
       ]
     },
@@ -147,6 +161,12 @@
           "bps": 327.9,
           "note": "Highest since Oct 20; AI Weekly summary of a Bloomberg report (Nov 20), provider not named, session not stated",
           "source": "https://aiweekly.co/alerts/coreweave-five-year-cds-blows-out-to-1233bp-as-ai-credit-trade-cracks-oracle"
+        },
+        {
+          "date": "2026-11-25",
+          "bps": 356,
+          "note": "Record, S&P Global Market Intelligence via BigGo (Nov 25); below 80 a year earlier. Reuters (same day) also gives a record 356. 24/7 Wall St. (Nov 28) gives 3.77% (377 bps) for Nov 25, citing Reuters and the WSJ, provider not named; shares fell about 8% to a 52-week low",
+          "source": "https://finance.biggo.com/news/327572f9-1422-43d5-98bb-b93416d5648b"
         }
       ],
       "bonds": []
@@ -173,6 +193,18 @@
           "bps": 466,
           "note": "Intraday, widest since October 2022 (457.5 at 06:53 GMT), Markit via Reuters; shares closed down 10.8%",
           "source": "https://www.thestar.com.my/tech/tech-news/2026/11/06/softbank-credit-risk-jumps-to-4-year-high-as-ai-fears-roil-market"
+        },
+        {
+          "date": "2026-11-25",
+          "bps": 501,
+          "note": "Wednesday (Tokyo), widest since October 2022, Markit via Reuters; shares fell 14% that day and almost 40% in November",
+          "source": "https://mix929.com/2026/11/24/ai-credit-default-swap-spreads-widen/"
+        },
+        {
+          "date": "2026-11-26",
+          "bps": 516,
+          "note": "06:30 Tokyo time Thursday, highest since October 2022, Bloomberg via Startup Fortune. Spread on the 9.75% dollar bond sold in September widened to about 644 bps",
+          "source": "https://startupfortune.com/insuring-softbanks-debt-costs-the-most-since-2022-as-openai-doubts-grow/"
         }
       ],
       "bonds": []
@@ -205,6 +237,12 @@
           "bps": 284.3,
           "note": "Record; widened up to 14.6 bps on Thursday as Tesla and SpaceX fell after the midterms. 24/7 Wall St., provider not named",
           "source": "https://247wallst.com/investing/2026/11/06/tesla-and-spacex-have-lost-457-billion-in-two-days/"
+        },
+        {
+          "date": "2026-11-25",
+          "bps": 296,
+          "note": "2.96%, record per Reuters; 24/7 Wall St. (Nov 28) figure as of Nov 25, provider not named",
+          "source": "https://247wallst.com/investing/2026/11/28/the-cost-of-insuring-spacex-and-oracle-against-default-just-hit-record-highs-wall-street-is-pricing-their-debt-like-junk/"
         }
       ],
       "bonds": []
