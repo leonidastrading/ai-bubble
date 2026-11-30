@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "notes": "Arrows point the way money flows (payer -> recipient). Amounts are headline USD billions as announced or reported; null = undisclosed. status: announced (company statement), reported (press reports, not confirmed), loi (letter of intent / not definitive). Public market values are computed live from price x shares; 'shares' is a fallback when SEC filings don't report a single share count. Private valuations are the latest priced round.",
   "nodes": [
     {
@@ -21,7 +21,7 @@
       "id": "ANTHROPIC",
       "name": "Anthropic",
       "ticker": "ANT",
-      "shares": 13219642276,
+      "shares": 13366642276,
       "private": {
         "valueB": 965,
         "asOf": "2026-05-28",
@@ -213,8 +213,8 @@
       "amountB": 300,
       "date": "2025-09-10",
       "status": "reported",
-      "label": "~$300B, five-year cloud contract (Stargate)",
-      "source": "https://alatirok.com/ai-circular-financing-explained/"
+      "label": "~$300B, five-year cloud contract (Stargate); on Nov 20, 2026 Oracle said the OpenAI contract is fully funded after its final capital raise",
+      "source": "https://finance.yahoo.com/technology/ai/articles/oracle-says-openai-contract-fully-224306974.html"
     },
     {
       "from": "ORCL",
