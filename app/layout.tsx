@@ -9,7 +9,11 @@ export const metadata: Metadata = {
   // Feed autodiscovery (<link rel="alternate">) so readers and bots given the page find the per-section feeds.
   alternates: {
     types: {
-      "application/rss+xml": SECTIONS.map((s) => ({ url: `/feed/${s.id}`, title: `AI Bubble Monitor: ${s.label}` })),
+      // The combined feed first: readers that take the first link get everything.
+      "application/rss+xml": [
+        { url: "/feed", title: "AI Bubble Monitor: all updates" },
+        ...SECTIONS.map((s) => ({ url: `/feed/${s.id}`, title: `AI Bubble Monitor: ${s.label}` })),
+      ],
       "application/feed+json": SECTIONS.map((s) => ({ url: `/feed/${s.id}.json`, title: `AI Bubble Monitor: ${s.label} (JSON)` })),
     },
   },

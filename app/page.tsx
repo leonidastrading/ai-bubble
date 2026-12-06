@@ -586,7 +586,7 @@ export default async function Page() {
           </p>
         </div>
         <div className="stamp">
-          Updated {updated} ET · refreshes daily · <a href="/feed">RSS feeds</a> · <ResetSettings />
+          Updated {updated} ET · refreshes daily · <a href="/feed">RSS</a> (<a href="/feeds.json">all feeds</a>) · <ResetSettings />
         </div>
       </header>
 

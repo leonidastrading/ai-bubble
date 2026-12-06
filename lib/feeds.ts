@@ -313,6 +313,30 @@ export function buildFeed(id: string, d: DashboardData, origin: string): Feed | 
   };
 }
 
+/** Every section's dated items in one feed (plus the daily signals snapshot), newest first. */
+export function buildAllFeed(d: DashboardData, origin: string): Feed {
+  const seen = new Set<string>();
+  const items: FeedItem[] = [];
+  for (const s of SECTIONS) {
+    const feed = buildFeed(s.id, d, origin);
+    for (const it of feed?.items ?? []) {
+      const isSnapshot = it.id.includes(":snapshot:");
+      if ((isSnapshot && s.id !== "signals") || seen.has(it.id)) continue;
+      seen.add(it.id);
+      items.push(isSnapshot ? it : { ...it, title: `[${s.label}] ${it.title}` });
+    }
+  }
+  items.sort((a, b) => iso(b.date).localeCompare(iso(a.date)));
+  return {
+    id: "all",
+    title: "AI Bubble Monitor: all updates",
+    description: "Every dated update across the AI Bubble Monitor (deals, SPV events, credit readings, filings, user figures, news) plus the daily signals snapshot.",
+    url: `${origin}/`,
+    updated: d.generatedAt,
+    items: items.slice(0, 200),
+  };
+}
+
 const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function toRss(feed: Feed, self: string): string {

@@ -15,6 +15,7 @@ export function GET() {
   <head><title>AI Bubble Monitor feeds</title></head>
   <body>
     <outline text="AI Bubble Monitor">
+      <outline type="rss" text="All updates" title="All updates" xmlUrl="${origin}/feed" htmlUrl="${origin}/" />
 ${outlines}
     </outline>
   </body>

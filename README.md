@@ -42,7 +42,7 @@ The deals live in `data/ai-deals.json`. Arrows point the way money flows (payer 
 
 Every section has its own feed, so other programs can follow the data:
 
-- `/feed` lists them all (JSON), and `/feed.opml` imports them into a feed reader in one go.
+- `/feed` is one RSS feed with every section's updates (JSON version: `/feed/all.json`). `/feeds.json` lists all the feeds, and `/feed.opml` imports them into a feed reader in one go.
 - `/feed/<section>` is RSS 2.0; `/feed/<section>.json` is the same feed as JSON Feed 1.1. Section ids are the page anchors (`signals`, `credit`, `anthropic`, `web`, `spv`, `fed`, ...).
 - Each feed has one snapshot item a day (guid `<section>:snapshot:<date>`) with the section's current numbers, one per line, plus dated items for what happened in it: deals (`web`), SPV events and loan prices (`spv`), CDS and bond readings (`credit`), filings and quarters (`anthropic`, `bdcs`, `software`), user figures (`users`), API price changes (`intel`), rotation episodes (`fed`) and headlines (`news`). Up to 100 items, newest first.
 - Feeds are cached like the page and rebuilt by the daily refresh. Links use `SITE_URL` if set, else the Vercel production domain.
