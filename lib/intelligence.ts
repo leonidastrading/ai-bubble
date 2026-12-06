@@ -205,7 +205,8 @@ export async function fetchBtosAi(): Promise<AdoptionSeries> {
     }
     return pts.sort((a, b) => a.t.localeCompare(b.t));
   };
-  const using = series(/did this business use Artificial Intelligence/);
+  // Census renamed AI "Super Intelligence or SI (formerly ... Artificial Intelligence or AI)" in late 2026.
+  const using = series(/did this business use (Artificial|Super) Intelligence/);
   if (using.length < 2) throw new Error("BTOS: AI use question not found");
-  return { using, expecting: series(/will be using Artificial Intelligence/) };
+  return { using, expecting: series(/will be using (Artificial|Super) Intelligence/) };
 }

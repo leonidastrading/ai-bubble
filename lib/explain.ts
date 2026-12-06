@@ -586,7 +586,7 @@ export const EXPLAIN: Record<string, Explanation> = {
     watch: "Open-weight models climbing the ECI column while staying at the cheap end of the price columns.",
   },
   btos: {
-    what: "Share of US businesses that used AI in any business function in the last two weeks, and the share expecting to within six months (Census Business Trends and Outlook Survey, biweekly).",
+    what: "Share of US businesses that used AI in any business function in the last two weeks, and the share expecting to within six months (Census Business Trends and Outlook Survey, biweekly). Census reworded the question in late 2025 and now calls AI 'Super Intelligence or SI'; its file covers only the periods since then.",
     why: "Enterprise use is what has to grow into the capex. Rising use with stagnant AI revenue points to the monetization gap; flat use is the stall in step 1.",
     watch: "The 'using' line flattening, or the 'expect to' line falling below it (businesses dropping AI rather than adding it).",
   },
