@@ -53,6 +53,8 @@ export async function GET(request: Request) {
   }
 
   revalidatePath("/");
+  // Per-section feeds are cached like the page.
+  revalidatePath("/feed/[section]", "page");
 
   return Response.json({
     ok: true,

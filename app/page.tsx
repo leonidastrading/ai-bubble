@@ -16,6 +16,7 @@ import { creditStress, impliedDefault5y, latestCds } from "@/lib/credit-stress";
 import { getDashboardData } from "@/lib/data";
 import { historyEnabled } from "@/lib/history";
 import { quarterRows } from "@/lib/quarters";
+import { SECTIONS } from "@/lib/sections";
 import type { Quote } from "@/lib/yahoo";
 
 // Rebuilt at most once a day, plus on demand by the daily cron (/api/refresh).
@@ -36,32 +37,6 @@ const REFS: Record<string, { y: number; label: string; tone: "calm" | "stress" |
   NFCI: [{ y: 0, label: "avg", tone: "watch" }],
   STLFSI4: [{ y: 0, label: "avg", tone: "watch" }],
 };
-
-const SECTIONS = [
-  { id: "signals", label: "Signals" },
-  ...TICKER_GROUPS.map((g) => ({ id: g.id, label: g.title.split(" (")[0] })),
-  { id: "capex", label: "Capex vs revenue" },
-  { id: "users", label: "AI users" },
-  { id: "anthropic", label: "Anthropic" },
-  { id: "circular", label: "Circular financing" },
-  { id: "web", label: "AI money web" },
-  { id: "spv", label: "SPV tracker" },
-  { id: "software", label: "Software & credit" },
-  { id: "bdcs", label: "BDCs & redemptions" },
-  { id: "gpu", label: "GPU rental" },
-  { id: "intel", label: "Cost of intelligence" },
-  { id: "valuation", label: "Bubble gauges" },
-  { id: "odds", label: "Prediction markets" },
-  { id: "credit", label: "Credit spreads" },
-  { id: "fed", label: "Concentration & Fed" },
-  { id: "gdp", label: "AI in GDP" },
-  { id: "labor", label: "Labor" },
-  { id: "consumer", label: "Consumers" },
-  { id: "economy", label: "Adoption & compute" },
-  { id: "trends", label: "Google Trends" },
-  { id: "news", label: "News" },
-  { id: "playbook", label: "Playbook" },
-];
 
 /** Keep the last year daily; thin older history to keep the page light. */
 function thin<T>(points: T[], recent = 260, older = 260): T[] {
@@ -611,7 +586,7 @@ export default async function Page() {
           </p>
         </div>
         <div className="stamp">
-          Updated {updated} ET · refreshes daily · <ResetSettings />
+          Updated {updated} ET · refreshes daily · <a href="/feed">RSS feeds</a> · <ResetSettings />
         </div>
       </header>
 
