@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "notes": "Reported market prices of AI borrowers' credit: 5-year credit default swap (CDS) spreads in basis points and bond prices in cents on the dollar, each from a dated report. Curated weekly; CDS data itself is behind paywalls (ICE, S&P, Bloomberg).",
   "borrowers": [
     {
@@ -167,6 +167,18 @@
           "bps": 356,
           "note": "Record, S&P Global Market Intelligence via BigGo (Nov 25); below 80 a year earlier. Reuters (same day) also gives a record 356. 24/7 Wall St. (Nov 28) gives 3.77% (377 bps) for Nov 25, citing Reuters and the WSJ, provider not named; shares fell about 8% to a 52-week low",
           "source": "https://finance.biggo.com/news/327572f9-1422-43d5-98bb-b93416d5648b"
+        },
+        {
+          "date": "2026-11-30",
+          "bps": 371,
+          "note": "Record 'on Monday' (Nov 30), Barchart (Dec 3, via Yahoo Finance) citing the research platform Global Markets Investor; provider not named, session not stated",
+          "source": "https://finance.yahoo.com/markets/stocks/articles/oracle-credit-default-swap-spreads-160013569.html"
+        },
+        {
+          "date": "2026-12-04",
+          "bps": 384.87,
+          "note": "Record, up 21.27 bps on Friday as shares fell about 9% below $100 to a three-year low after a WSJ report that OpenAI trailed its Q4 revenue targets; Markit data per Global Eye 24 (AI-assisted news desk), 384.87 also in PrimeXBT. Global Eye's later update says it closed at a record 400 bps (provider not named). Yields on the 2031 and 2036 notes hit records (no figures given) Same Markit figure (384.87, +21.27 bp) also reported by PrimeXBT: https://primexbt.com/news/oracles-credit-default-swaps-hit-a-record-384-87-basis-points-as-ai-buildout-wor/",
+          "source": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
         }
       ],
       "bonds": []
