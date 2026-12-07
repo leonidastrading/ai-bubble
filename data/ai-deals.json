@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "notes": "Arrows point the way money flows (payer -> recipient). Amounts are headline USD billions as announced or reported; null = undisclosed. status: announced (company statement), reported (press reports, not confirmed), loi (letter of intent / not definitive). Public market values are computed live from price x shares; 'shares' is a fallback when SEC filings don't report a single share count. Private valuations are the latest priced round.",
   "nodes": [
     {
@@ -80,7 +80,7 @@
       "id": "CRWV",
       "name": "CoreWeave",
       "ticker": "CRWV",
-      "shares": 556100000
+      "shares": 563100000
     },
     {
       "id": "NBIS",
@@ -140,9 +140,9 @@
       "id": "VOLTA",
       "name": "Volta",
       "private": {
-        "valueB": null,
-        "asOf": null,
-        "source": null
+        "valueB": 2.4,
+        "asOf": "2026-08-04",
+        "source": "https://thenextweb.com/news/volta-ai-cloud-300m-nvidia-dell-2-4bn"
       }
     },
     {
@@ -330,11 +330,11 @@
       "from": "NVDA",
       "to": "NSCALE",
       "type": "credit",
-      "amountB": 1,
+      "amountB": 2,
       "date": "2026-07-26",
-      "status": "reported",
-      "label": "$1B pre-IPO notes, after earlier equity investment",
-      "source": "https://ai-circular-economy.com/"
+      "status": "announced",
+      "label": "$2B of convertible loan notes: $1B subscribed in Nscale's Sept 15, 2026 pre-IPO round plus a further $1B 'NVIDIA Sale' expected to close around Nov 16 (closing not confirmed); also guarantees up to $860.3M of Nscale's Ward County, Texas lease (Nscale S-1/A, Nov 12). Reported in talks (Oct 29) to guarantee debt for the Anthropic Monarch campus; nothing signed",
+      "source": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
     },
     {
       "from": "ANTHROPIC",
@@ -390,11 +390,11 @@
       "from": "SPCX",
       "to": "NVDA",
       "type": "hardware",
-      "amountB": 40,
+      "amountB": 51.3,
       "date": "2026-01-06",
-      "status": "reported",
-      "label": "Colossus GPU clusters; ~$40B Apollo-led package (FT: ~$30B bonds + $10B loans) to fund a new Nvidia chip order. On Oct 24 SpaceX signed a binding commitment for a ~$40B GPU finance lease with an Apollo-managed lessor (8-K)",
-      "source": "https://investinglive.com/stocks/spacex-seeks-40-billion-in-debt-led-by-apollo-to-fund-nvidia-chip-order-ft-says/"
+      "status": "announced",
+      "label": "Colossus GPU clusters; Apollo-led financing for a new Nvidia Vera Rubin order (binding commitment Oct 24; ~$44B of notes priced Nov 20). On Dec 1 SpaceX signed the definitive Master Equipment Lease: an Apollo-managed lessor buys up to ~$51.3B of GPU pods and leases them to SpaceX over ~5 years at a weighted-average ~8.28%, with a 15% initial rent (~$7.7B) per tranche (8-K, Dec 4)",
+      "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
     },
     {
       "from": "NVDA",

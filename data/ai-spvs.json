@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "notes": "Special purpose vehicles that hold AI data centers or GPUs and carry the debt that paid for them, keeping it off the tenant's balance sheet. Amounts are USD billions as reported; null = undisclosed. status: closed (financing completed), raising (in market), reported (press reports, terms unconfirmed). 'stress' records the latest reported secondary price of the SPV's loans or bonds, in cents on the dollar (100 = par). Reviewed weekly with data/ai-deals.json.",
   "spvs": [
     {
@@ -381,7 +381,7 @@
     },
     {
       "id": "crwv-meta-loan-2026",
-      "name": "CoreWeave Meta-backed GPU loan (Nov 2026)",
+      "name": "CoreWeave DDTL 4.5 (Meta-backed GPU loan, Dec 2026)",
       "project": "GPUs and related infrastructure serving CoreWeave's Meta contract",
       "type": "gpu",
       "tenants": [
@@ -400,8 +400,8 @@
       ],
       "debtB": 4.3,
       "equityB": null,
-      "rating": "Investment grade expected (not yet assigned)",
-      "terms": "Six-year, fully amortizing secured loan through a separate entity, backed by a take-or-pay Meta contract; funded at closing into escrow, drawable through Sept 30, 2027 at up to 90% loan-to-cost (final draw needs 1.20x DSCR); minimum 1.15x DSCR and minimum liquidity covenants; three-month liquidity reserve. Parent CoreWeave is rated junk; its unsecured 9.625% 2032 notes hit a record low of 74.9 cents on Nov 24",
+      "rating": "A-(EXP) (Fitch, expected); Baa1 expected (Moody's, reported)",
+      "terms": "Six-year, fully amortizing secured delayed-draw term loan of up to ~$4.3B through a separate entity (DDTL 4.5), backed by a take-or-pay Meta contract and ~60,000 Nvidia GB300 GPUs at Core Scientific's Dalton, Georgia site; fully funded at closing, part paid out and the rest into escrow, drawable through Sept 30, 2027 at up to 90% loan-to-cost (final draw needs 1.20x DSCR); minimum 1.15x DSCR and minimum liquidity covenants; three-month liquidity reserve. Parent CoreWeave is rated junk (Fitch BB-, Moody's Ba3); its unsecured 9.625% 2032 notes hit a record low of 74.9 cents on Nov 24",
       "date": "2026-11-11",
       "status": "raising",
       "stress": null,
@@ -421,12 +421,27 @@
           "date": "2026-11-30",
           "text": "Morgan Stanley and MUFG launch syndication of ~$4.3B, six-year loan tied to Meta at SOFR + 3.25% and 98.5–99 cents; commitments due Dec 3",
           "source": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Fitch assigns an expected A-(EXP) rating, Stable Outlook, three notches above CoreWeave's BB- corporate rating; ~1.17x stressed DSCR",
+          "source": "https://cryptonews.net/news/finance/33838641/"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Bloomberg: orders top $10B; spread cut by a quarter point to SOFR + 3.00% at 98.75 cents (midpoint of talk), about a 7% yield; Moody's Baa1 expected",
+          "source": "https://aiweekly.co/alerts/coreweave-trims-rate-on-43b-ai-chip-backed-term-loan-after-orders-top-10b"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "CoreWeave prospectus supplement: still 'in the process of entering into' the ~$4.3B DDTL 4.5 Facility; parent concurrently sells ~$3.0B of stock and pre-funded warrants with detachable $95 warrants at $60 per unit",
+          "source": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
         }
       ],
       "pricing": {
-        "spreadBps": 325,
-        "note": "Initial price talk SOFR + 3.25% at 98.50–99.00 cents; not yet final",
-        "source": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html"
+        "spreadBps": 300,
+        "note": "Tightened from initial talk of SOFR + 3.25% (98.50–99.00 cents) to SOFR + 3.00% at 98.75 cents after orders topped $10B (Bloomberg, Dec 3); final allocation and closing not yet reported",
+        "source": "https://aiweekly.co/alerts/coreweave-trims-rate-on-43b-ai-chip-backed-term-loan-after-orders-top-10b"
       }
     },
     {
@@ -674,14 +689,14 @@
         "KKR",
         "PIMCO"
       ],
-      "debtB": 40,
+      "debtB": 44,
       "equityB": null,
-      "rating": null,
-      "terms": "SPV managed by Apollo-backed Atlas SP buys GPU pods (Nvidia Vera Rubin) and leases them to SpaceX in tranches of about five to five and a quarter years, with no residual value guarantee from SpaceX; quarterly rent of 1/20 of financed cost plus a fixed rate set at pricing; ~$40B aggregate principal, which with a $7B lease prepayment funds ~$47.3B of Rubin chips; committed by financing parties led by Apollo and Goldman Sachs, with anchor commitments from BlackRock, Goldman Sachs Asset Management and KKR-advised accounts; includes a Goldman-led $8.3B senior secured loan to be sold down to banks and Rule 144A bond tranches (PIMCO reportedly buying $4B of the A2 mezzanine tranche; junior tranche talked as high as 8.75%); expected to close before year-end, with leases starting in H1 2027 as GPUs are delivered",
+      "rating": "A3 Class A / Baa1 Class B (Moody's, provisional); A- (KBRA, preliminary, Class A)",
+      "terms": "SPV managed by Apollo-backed Atlas SP buys GPU pods (Nvidia Vera Rubin) and leases them to SpaceX in tranches of about five years, with no residual value guarantee from SpaceX. Definitive Master Equipment Lease signed Dec 1, 2026: purchase price up to ~$51.3B; SpaceX pays an initial rent of 15% of each tranche (~$7.7B in total) and quarterly rent of 1/19 of financed cost plus interest at a weighted-average ~8.28%; financed cost ~$43.6B; nominal buyout at lease end; early termination needs a make-whole (8-K). Funded by ~$44B of senior and subordinated notes (oversubscribed and upsized) priced Nov 20 via Saturn Funding Trust, led by Apollo and Goldman Sachs (sole structuring agent), with anchor commitments from BlackRock, Goldman Sachs Asset Management and KKR-advised accounts; reportedly ~$32B of bonds (largest tranche ~$25.2B A3 notes at 8.259%; $4.37B A2 notes due 2031 at 7.666%) plus syndicated loans incl. a Goldman-led $8.3B senior secured loan; PIMCO reportedly bought $4B of A2. Leases start as GPUs are delivered in H1 2027",
       "date": "2026-10-24",
-      "status": "raising",
+      "status": "closed",
       "stress": null,
-      "source": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
+      "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
       "events": [
         {
           "date": "2026-10-06",
@@ -707,6 +722,21 @@
           "date": "2026-11-06",
           "text": "Goldman and Apollo begin selling pieces ahead of formal syndication: Goldman-led $8.3B senior secured loan to banks, bond tranches to asset managers; SPV managed by Apollo-backed Atlas SP; no residual value guarantee from SpaceX",
           "source": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-apollo-changes-position-151700645.html"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Apollo and Goldman Sachs price ~$44B of senior and subordinated notes, oversubscribed and upsized; reported tranche yields 8.259% (~$25.2B A3 notes) and 7.666% ($4.37B A2 notes due 2031), per a source familiar with the sale",
+          "source": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "CNBC: issuer Saturn Funding Trust sells $40.2B of securities, incl. $27.2B Class A senior secured notes (Moody's provisional A3, KBRA preliminary A-) and $2.4B Class B notes (Moody's Baa1)",
+          "source": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "SpaceX signs the definitive Master Equipment Lease: up to ~$51.3B of equipment, ~8.28% weighted-average rate, 15% initial rent per tranche (~$7.7B), ~$43.6B financed cost (8-K filed Dec 4)",
+          "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm"
         }
       ]
     },
