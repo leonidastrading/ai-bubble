@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "notes": "Millions. Dates are when the figure was announced (day 01 = month only, as noted). Each series is one metric; weekly, monthly and daily users, paid seats and queries are never mixed. Most company figures are floors ('more than X'). Definitions differ: Gemini = app plus web, excluding Search; Meta AI = use across all Meta apps; Microsoft = all first-party Copilots; Grok includes use inside X. Third-party estimates are tagged sourceType third-party. Revenue is excluded.",
   "series": [
     {
@@ -315,6 +315,22 @@
           "value": 50,
           "source": "https://9to5mac.com/2026/02/27/chatgpt-approaching-1-billion-weekly-active-users/",
           "note": "'More than 50M consumer subscribers' (funding announcement)"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-paid-total",
+      "lab": "OpenAI",
+      "product": "ChatGPT (all paid plans)",
+      "metric": "Paying people and businesses, consumer and business plans combined",
+      "label": "ChatGPT paying users (incl. business)",
+      "group": "paid",
+      "points": [
+        {
+          "date": "2026-12-02",
+          "value": 100,
+          "source": "https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/",
+          "note": "'More than 100 million people and businesses now pay for ChatGPT' (OpenAI press briefing on Dots, first reported by Business Insider); a spokesperson said it includes business subscriptions, so it is not comparable with the consumer-only series"
         }
       ]
     },

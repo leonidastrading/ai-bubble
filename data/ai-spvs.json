@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "notes": "Special purpose vehicles that hold AI data centers or GPUs and carry the debt that paid for them, keeping it off the tenant's balance sheet. Amounts are USD billions as reported; null = undisclosed. status: closed (financing completed), raising (in market), reported (press reports, terms unconfirmed). 'stress' records the latest reported secondary price of the SPV's loans or bonds, in cents on the dollar (100 = par). Reviewed weekly with data/ai-deals.json.",
   "spvs": [
     {
@@ -400,12 +400,12 @@
       ],
       "debtB": 4.3,
       "equityB": null,
-      "rating": "A-(EXP) (Fitch, expected); Baa1 expected (Moody's, reported)",
+      "rating": "A- (Fitch), Baa1 (Moody's), A (low) (DBRS)",
       "terms": "Six-year, fully amortizing secured delayed-draw term loan of up to ~$4.3B through a separate entity (DDTL 4.5), backed by a take-or-pay Meta contract and ~60,000 Nvidia GB300 GPUs at Core Scientific's Dalton, Georgia site; fully funded at closing, part paid out and the rest into escrow, drawable through Sept 30, 2027 at up to 90% loan-to-cost (final draw needs 1.20x DSCR); minimum 1.15x DSCR and minimum liquidity covenants; three-month liquidity reserve. Parent CoreWeave is rated junk (Fitch BB-, Moody's Ba3); its unsecured 9.625% 2032 notes hit a record low of 74.9 cents on Nov 24",
       "date": "2026-11-11",
-      "status": "raising",
+      "status": "closed",
       "stress": null,
-      "source": "https://finance.yahoo.com/technology/ai/articles/coreweave-seeks-4-3-billion-132322211.html",
+      "source": "https://www.financialcontent.com/article/bizwire-2026-12-14-coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand",
       "events": [
         {
           "date": "2026-11-11",
@@ -436,12 +436,17 @@
           "date": "2026-12-07",
           "text": "CoreWeave prospectus supplement: still 'in the process of entering into' the ~$4.3B DDTL 4.5 Facility; parent concurrently sells ~$3.0B of stock and pre-funded warrants with detachable $95 warrants at $60 per unit",
           "source": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "CoreWeave announces the $4.3B DDTL 4.5 facility has closed at SOFR + 300 bp, implied yield 7.4%; rated A- (Fitch), Baa1 (Moody's), A (low) (DBRS); its second non-recourse investment-grade facility, backed by a long-term contract with an investment-grade customer",
+          "source": "https://www.financialcontent.com/article/bizwire-2026-12-14-coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand"
         }
       ],
       "pricing": {
         "spreadBps": 300,
-        "note": "Tightened from initial talk of SOFR + 3.25% (98.50–99.00 cents) to SOFR + 3.00% at 98.75 cents after orders topped $10B (Bloomberg, Dec 3); final allocation and closing not yet reported",
-        "source": "https://aiweekly.co/alerts/coreweave-trims-rate-on-43b-ai-chip-backed-term-loan-after-orders-top-10b"
+        "note": "Closed at SOFR + 3.00% with an implied yield of 7.4% (CoreWeave, Dec 14), tightened from initial talk of SOFR + 3.25% after orders topped $10B",
+        "source": "https://www.financialcontent.com/article/bizwire-2026-12-14-coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "notes": "Arrows point the way money flows (payer -> recipient). Amounts are headline USD billions as announced or reported; null = undisclosed. status: announced (company statement), reported (press reports, not confirmed), loi (letter of intent / not definitive). Public market values are computed live from price x shares; 'shares' is a fallback when SEC filings don't report a single share count. Private valuations are the latest priced round.",
   "nodes": [
     {
@@ -173,8 +173,8 @@
       "amountB": 105,
       "date": "2026-08-17",
       "status": "announced",
-      "label": "Guarantee of up to $105B of OpenAI's lease payments for the Pike County, Ohio campus built by SoftBank-backed SB Energy (Nvidia SEC filing)",
-      "source": "https://fortune.com/2026/08/18/openai-data-center-deal-with-nvidia-comes-in-145-billion-lower-than-reportedsignaling-concerns-of-artificial-demand-for-chips/"
+      "label": "Guarantees capped at $105B (signed in Nvidia's fiscal Q3 FY27) of lease payments by an OpenAI affiliate for ~4.25 GW at SB Energy's PORTS campus, Pike County, Ohio; 20-year leases, effective only as leases commence (first of nine phases in FY2029). Nvidia's total guarantee exposure is $118.0B; no payments made to date (10-Q, Dec 9, 2026)",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
     },
     {
       "from": "OPENAI",
@@ -343,7 +343,7 @@
       "amountB": 44.6,
       "date": "2026-08-26",
       "status": "announced",
-      "label": "Up to $44.6B into 2033 for 460 MW at Nscale's Monarch campus, West Virginia (signed Aug 25; confirmed in Anthropic's S-1); Nscale must use best efforts to obtain financing",
+      "label": "Up to $44.6B into 2033 for 460 MW at Nscale's Monarch campus, West Virginia (signed Aug 25; confirmed in Anthropic's S-1); Nscale must use best efforts to obtain financing; Dec 9, 2026: Nscale began a 'managed ramp-down' at Monarch, pausing work until project financing closes (expected Q1 2027); Bloomberg says Anthropic can walk away if capacity is late",
       "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
     },
     {

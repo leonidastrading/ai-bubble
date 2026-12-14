@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "notes": "Reported market prices of AI borrowers' credit: 5-year credit default swap (CDS) spreads in basis points and bond prices in cents on the dollar, each from a dated report. Curated weekly; CDS data itself is behind paywalls (ICE, S&P, Bloomberg).",
   "borrowers": [
     {
@@ -179,6 +179,12 @@
           "bps": 384.87,
           "note": "Record, up 21.27 bps on Friday as shares fell about 9% below $100 to a three-year low after a WSJ report that OpenAI trailed its Q4 revenue targets; Markit data per Global Eye 24 (AI-assisted news desk), 384.87 also in PrimeXBT. Global Eye's later update says it closed at a record 400 bps (provider not named). Yields on the 2031 and 2036 notes hit records (no figures given) Same Markit figure (384.87, +21.27 bp) also reported by PrimeXBT: https://primexbt.com/news/oracles-credit-default-swaps-hit-a-record-384-87-basis-points-as-ai-buildout-wor/",
           "source": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
+        },
+        {
+          "date": "2026-12-07",
+          "bps": 400,
+          "note": "Threshold, not an exact quote: the Financial Times reported the 5-year CDS above 400 bp on Dec 7, wider than the average single-B bond, with Oracle bonds at an average price of 74 cents (per TradingKey, Dec 11; FT not opened). By Dec 10 protection cost more than the average junk-bond spread (Bloomberg data)",
+          "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345681-oracle-stock-outlook-before-december-14-earnings-orcl-92-44-credit-stress-december-11-2026-tradingkey"
         }
       ],
       "bonds": []
@@ -217,6 +223,12 @@
           "bps": 516,
           "note": "06:30 Tokyo time Thursday, highest since October 2022, Bloomberg via Startup Fortune. Spread on the 9.75% dollar bond sold in September widened to about 644 bps",
           "source": "https://startupfortune.com/insuring-softbanks-debt-costs-the-most-since-2022-as-openai-doubts-grow/"
+        },
+        {
+          "date": "2026-12-04",
+          "bps": 585,
+          "note": "'About 585 basis points by the end of last week', the most since August 2009 (Bloomberg, via Yahoo Finance/BeInCrypto, Dec 6); approximate",
+          "source": "https://finance.yahoo.com/markets/options/articles/softbanks-credit-risk-hits-17-074922814.html"
         }
       ],
       "bonds": []
